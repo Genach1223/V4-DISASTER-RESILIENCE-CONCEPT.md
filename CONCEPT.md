@@ -227,5 +227,22 @@ Prepare during normal operations. Remain functional during disruption. Improve t
 V4 aims to make communication planning more accessible and resilient, while keeping essential emergency capabilities available without charge.
 
 ⸻
+8.1 Public Interest and Funding Policy
 
+V4 is intended to support public safety and disaster resilience.
+
+The project will follow these principles:
+
+* Essential emergency functions will remain free for general consumers.
+* Emergency access will not depend on the user’s ability to pay.
+* Public funding, government grants, research partnerships, and disaster-prevention programs will be explored to support development and maintenance.
+* Municipalities and public organizations may support deployment, training, validation, and operational readiness through appropriate funding arrangements.
+* Commercial revenue will primarily come from non-emergency services, organizational features, training systems, and advanced planning capabilities.
+
+If public funding or institutional partnerships cannot be secured, development will proceed incrementally within available resources.
+
+The project will prioritize sustainable development, transparent validation, and accumulated real-world results rather than introducing emergency access fees.
+
+Core Principle: Emergency assistance should not be restricted by the user’s financial circumstances.
 © 2026 Genach1223. All Rights Reserved.
+
